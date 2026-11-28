@@ -1,14 +1,14 @@
-# Pele Editor 1.4.0 — Build diagrams with a right-click
+# Pele Editor 1.5.0 — Edit diagrams in the sidebar
 
-Create a diagram from Obsidian's note editor, then build it by right-clicking its parts.
+Click a diagram to open a visual editor in Obsidian's right sidebar. Edit its title, colors, data, and appearance while the diagram updates as you type.
 
-- **Insert Pele chart** offers simple starters for all 32 diagram types. A command-palette picker is also available.
-- Add, rename, remove, and edit values with chart-specific forms and existing-node dropdowns.
-- Add Sankey root/peer nodes and connections, Pie slices, Kanban columns/cards, Mindmap children/siblings, Ishikawa categories/entries, and Venn sets/overlaps.
-- Insert Swimlane lanes and Timeline sections relative to the selected component. Add XY categories/plots and Radar axes/curves while keeping series values aligned.
-- Preview cascading removals and undo recent diagram edits.
-- Existing colors and supported Customize settings follow your edits, ready for image and animation export.
+- **Build visually across all 32 chart types.** Add, rename, remove, and reorder supported components in grouped cards. Existing right-click menus remain available.
+- **Style individual elements.** Collapsible Appearance controls offer applicable shapes, Architecture icons, opacity, outlines, and label colors, bold, and italic. Saved appearance carries into image and animation exports.
+- **Work with long Timeline text.** Period and event names wrap in resizable multiline fields. Inline events and indented event blocks are supported, including the add, rename, and delete fixes from testing.
+- **Edit Gantt schedules more easily.** Reorder sections and task rows while retaining their times, IDs, and dependencies. Task IDs appear in cards and on hover in the diagram. Edit start/finish times, durations, time formats, and independent vertical markers; add tasks inside their section.
+- **Find the right controls.** Radar separates Axes and Curves, with Add buttons below each list. Sankey separates Nodes and Connections. Venn sets and overlaps have individual appearance controls and reorder arrows; set order affects circle placement and drawing order.
+- **Keep source edits protected.** Queued writes preserve typing focus and cursor position. Invalid drafts leave saved content intact, and an item's unfinished text no longer blocks removing that item.
 
-This release also fixes Mindmap insertion at the end of a block, initializes YAML for new and pasted charts, and restores normal spacing in diagram-editing forms. Mobile keeps long-press menus and searchable pickers.
+The sidebar and ribbon use the Pele Editor logo. Purchase links include fixed Obsidian campaign tags; diagrams continue to render and export locally.
 
-Requires Obsidian 1.15.0 or later. The seven-day trial and $5 one-time unlock continue to apply.
+Requires Obsidian 1.15.0 or later. The seven-day trial and $5 one-time unlock continue to apply. Existing licenses, saved presets, export options, and animations are retained.

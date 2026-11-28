@@ -4,6 +4,20 @@ Style, customize, animate, and export Mermaid diagrams rendered by [Pele](https:
 
 ![Diagram styled with Pele Editor|284](images/venn-diagram.png)![Diagram styled with Pele Editor|376](images/scene-analysis-timeline.png)
 
+## New in 1.5.0: Edit diagrams in the sidebar
+
+![[images/side-panel.png]]
+
+Click a diagram in Live Preview or Reading view to open **Pele Editor** in Obsidian's right sidebar. Change the title, apply a Color Series, and add or edit the diagram's components in grouped cards. Text and values update the diagram as you type.
+
+- Build visually across all 32 chart types, with Add/Remove controls and arrows for supported ordering.
+- Open a component's **Appearance** group for applicable shapes, icons, opacity, outlines, and label styling. Changes are saved with the note and included in exports.
+- Write longer Timeline period and event names in wrapping, resizable multiline fields.
+- Edit Gantt times, durations, dependencies, and vertical markers. Reorder sections and task rows while retaining schedules; task IDs are shown in cards and on hover.
+- Use separate Axes/Curves panels in Radar and Nodes/Connections panels in Sankey. Customize Venn sets and overlaps individually; reordering sets changes circle placement and drawing order.
+
+The existing right-click menus, image export, and animation tools remain available. Use **Pele Editor: Open diagram editor** in the command palette, or the Pele Editor ribbon icon, to open the panel at any time.
+
 ## Quick start
 
 1. Open a rendered Mermaid diagram in Obsidian's Reading view or Live Preview.
