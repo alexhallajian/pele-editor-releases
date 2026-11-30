@@ -1,14 +1,15 @@
-# Pele Editor 1.5.0 — Edit diagrams in the sidebar
+# Pele Editor 1.6.0 — Build in sequence
 
-Click a diagram to open a visual editor in Obsidian's right sidebar. Edit its title, colors, data, and appearance while the diagram updates as you type.
+New **Animate → Entrance → Build in sequence** preset:
 
-- **Build visually across all 32 chart types.** Add, rename, remove, and reorder supported components in grouped cards. Existing right-click menus remain available.
-- **Style individual elements.** Collapsible Appearance controls offer applicable shapes, Architecture icons, opacity, outlines, and label colors, bold, and italic. Saved appearance carries into image and animation exports.
-- **Work with long Timeline text.** Period and event names wrap in resizable multiline fields. Inline events and indented event blocks are supported, including the add, rename, and delete fixes from testing.
-- **Edit Gantt schedules more easily.** Reorder sections and task rows while retaining their times, IDs, and dependencies. Task IDs appear in cards and on hover in the diagram. Edit start/finish times, durations, time formats, and independent vertical markers; add tasks inside their section.
-- **Find the right controls.** Radar separates Axes and Curves, with Add buttons below each list. Sankey separates Nodes and Connections. Venn sets and overlaps have individual appearance controls and reorder arrows; set order affects circle placement and drawing order.
-- **Keep source edits protected.** Queued writes preserve typing focus and cursor position. Invalid drafts leave saved content intact, and an item's unfinished text no longer blocks removing that item.
+- Radar values grow outward one vertex at a time, curve by curve. Each curve’s fill fades in after its values finish.
+- XY bars grow from the axis baseline. Line plots draw from point to point, revealing markers on arrival. Vertical/horizontal axes and negative values are supported.
+- Pie wedges sweep into place one slice at a time.
+- Sankey follows each source downstream. Ribbons reveal fixed OKLCH shorter-hue gradients, including the correct intermediate color at the advancing tip. Shared downstream paths receive a brief growing highlight for the next source.
+- Mindmap, Flowchart, C4, Class, ER, State, and other supported node diagrams draw connections before revealing receiving nodes. Cycles, merges, and disconnected components complete without repeating nodes.
+- Gantt task bars grow from their scheduled starts, followed by their labels. Milestones appear in sequence.
+- Legends fade in once the data build finishes.
 
-The sidebar and ribbon use the Pele Editor logo. Purchase links include fixed Obsidian campaign tags; diagrams continue to render and export locally.
+The same sequence drives preview, MP4, animated PNG, and script-free animated SVG. Transparent backgrounds remain available for SVG and PNG. Selecting this preset starts at six seconds; 8, 12, and 20 second durations are available for complex diagrams. Existing entrances remain available.
 
-Requires Obsidian 1.15.0 or later. The seven-day trial and $5 one-time unlock continue to apply. Existing licenses, saved presets, export options, and animations are retained.
+Requires Obsidian 1.15.0 or later. Existing trial, licenses, presets, notes, and saving options continue to apply.

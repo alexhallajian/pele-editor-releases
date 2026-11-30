@@ -4,6 +4,21 @@ Style, customize, animate, and export Mermaid diagrams rendered by [Pele](https:
 
 ![Diagram styled with Pele Editor|284](images/venn-diagram.png)![Diagram styled with Pele Editor|376](images/scene-analysis-timeline.png)
 
+## New in 1.6.0: Build in sequence
+
+Turn a diagram into an animation that follows its data and connections. Right-click the diagram, choose **Animate…**, then select **Build in sequence**.
+
+- **Radar:** values grow outward one point at a time, curve by curve, with each fill fading in after its values finish.
+- **XY:** bars grow from the axis baseline; lines draw from point to point as their markers appear.
+- **Pie:** slices sweep into place one after another.
+- **Sankey:** follow each source downstream as its connections grow toward their destinations. Gradients retain the correct color at the advancing edge, and shared downstream routes receive a brief growing highlight.
+- **Mindmap and node diagrams:** the first node appears, its connection draws, then the next node appears. Continue through branches and complex networks.
+- **Gantt:** task bars grow into place while retaining their scheduled positions.
+
+Legends fade in after the chart finishes. Choose 6 seconds for a simple chart, or 8, 12, or 20 seconds to give a detailed diagram more time to unfold. Export MP4 for a video post or presentation; choose animated PNG or SVG for transparency.
+
+Animation is created locally in Obsidian. Existing entrance presets remain available.
+
 ## New in 1.5.0: Edit diagrams in the sidebar
 
 ![[images/side-panel.png]]
