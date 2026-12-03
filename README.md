@@ -4,6 +4,16 @@ Style, customize, animate, and export Mermaid diagrams rendered by [Pele](https:
 
 ![Diagram styled with Pele Editor|284](images/venn-diagram.png)![Diagram styled with Pele Editor|376](images/scene-analysis-timeline.png)
 
+## New in 1.7.0: Find components and order Sankey diagrams
+
+![Findcomponents|376](images/scroll-and-highlight-side-panel.png)
+
+Click a node, label, connection, or plotted value to find its controls in the Pele Editor sidebar. The panel scrolls to the matching field group, then its border fades to bright orange and back. It works across all 32 chart types, including nested items and repeated labels. Click again to locate it again; reduced motion uses a direct jump and a brief static highlight.
+
+Sankey diagrams now have up/down arrows for nodes within each column and for connections sharing a source. Choose **Largest first** to sort node totals within each column, then adjust the order with the arrows. **Use automatic order** restores Pele’s native layout.
+
+Your chosen Sankey order is saved with the diagram and carries into image and animation exports. Values, connections, and colors stay attached to their elements.
+
 ## New in 1.6.0: Build in sequence
 
 Turn a diagram into an animation that follows its data and connections. Right-click the diagram, choose **Animate…**, then select **Build in sequence**.

@@ -147,3 +147,16 @@ svg:is([class^="pele-"], [class*=" pele-"]) {
 .pele-sidebar-multiline { display: block; min-height: 76px; height: auto; resize: vertical; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; padding: 8px 10px; }
 .pele-sidebar-appearance { margin: 14px 0 6px; border-top: 1px solid var(--background-modifier-border); padding-top: 12px; }
 .pele-sidebar-appearance > summary { cursor: pointer; font-size: var(--font-ui-small); font-weight: var(--font-semibold); }
+
+/* One slow pulse after the clicked component has finished scrolling into view. */
+.pele-sidebar-revealed { animation: pele-sidebar-reveal 1.35s ease-out; }
+.pele-sidebar-diagram-title { border: 1px solid transparent; border-radius: 8px; padding: 8px; }
+@keyframes pele-sidebar-reveal {
+  0%, 100% { border-color: var(--background-modifier-border); box-shadow: 0 0 0 0 transparent; }
+  20%, 42% { border-color: #ff8a1f; box-shadow: 0 0 0 1px #ff8a1f; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pele-sidebar-revealed { animation: none; border-color: #ff8a1f; box-shadow: 0 0 0 1px #ff8a1f; }
+}
+
+.pele-sidebar-column-heading { margin: 20px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--background-modifier-border); color: var(--text-muted); font-size: var(--font-ui-small); }

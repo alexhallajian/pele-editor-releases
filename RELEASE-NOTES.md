@@ -1,15 +1,9 @@
-# Pele Editor 1.6.0 — Build in sequence
+# Pele Editor 1.7.0 — Find components and order Sankey diagrams
 
-New **Animate → Entrance → Build in sequence** preset:
+- Click a diagram element to scroll the sidebar to its matching field group. Once scrolling finishes, the border fades to bright orange and back. Works across chart types, including nested items, repeated labels, connections, and plotted values.
+- Repeated clicks locate the component again. Another selection or manual scrolling cancels the previous reveal. Inputs retain their cursor; reduced motion uses a direct jump and brief static highlight.
+- Sankey node arrows now set top-to-bottom order within each column. Connection arrows reorder ribbons sharing a source.
+- Choose **Largest first** to sort Sankey node totals within each column, or **Use automatic order** to restore the native layout. Nodes have column headings in the sidebar.
+- Chosen Sankey ordering persists with the diagram and carries into image and animation exports, with values, connectivity, colors, and ribbon widths preserved.
 
-- Radar values grow outward one vertex at a time, curve by curve. Each curve’s fill fades in after its values finish.
-- XY bars grow from the axis baseline. Line plots draw from point to point, revealing markers on arrival. Vertical/horizontal axes and negative values are supported.
-- Pie wedges sweep into place one slice at a time.
-- Sankey follows each source downstream. Ribbons reveal fixed OKLCH shorter-hue gradients, including the correct intermediate color at the advancing tip. Shared downstream paths receive a brief growing highlight for the next source.
-- Mindmap, Flowchart, C4, Class, ER, State, and other supported node diagrams draw connections before revealing receiving nodes. Cycles, merges, and disconnected components complete without repeating nodes.
-- Gantt task bars grow from their scheduled starts, followed by their labels. Milestones appear in sequence.
-- Legends fade in once the data build finishes.
-
-The same sequence drives preview, MP4, animated PNG, and script-free animated SVG. Transparent backgrounds remain available for SVG and PNG. Selecting this preset starts at six seconds; 8, 12, and 20 second durations are available for complex diagrams. Existing entrances remain available.
-
-Requires Obsidian 1.15.0 or later. Existing trial, licenses, presets, notes, and saving options continue to apply.
+Requires Obsidian 1.15.0 or later. Existing licenses, presets, notes, and animations continue to apply.
