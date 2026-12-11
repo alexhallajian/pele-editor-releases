@@ -1,9 +1,11 @@
-# Pele Editor 1.7.0 — Find components and order Sankey diagrams
+# Pele Editor 1.8.0 — Use Case editing improvements
 
-- Click a diagram element to scroll the sidebar to its matching field group. Once scrolling finishes, the border fades to bright orange and back. Works across chart types, including nested items, repeated labels, connections, and plotted values.
-- Repeated clicks locate the component again. Another selection or manual scrolling cancels the previous reveal. Inputs retain their cursor; reduced motion uses a direct jump and brief static highlight.
-- Sankey node arrows now set top-to-bottom order within each column. Connection arrows reorder ribbons sharing a source.
-- Choose **Largest first** to sort Sankey node totals within each column, or **Use automatic order** to restore the native layout. Nodes have column headings in the sidebar.
-- Chosen Sankey ordering persists with the diagram and carries into image and animation exports, with values, connectivity, colors, and ribbon widths preserved.
+- Use Case now has separate Actors, Use cases and Connections sections.
+- Move actors, use cases and connections with their up/down arrows. Related connection order helps the native layout follow the requested item order; identities, relationships and system-boundary membership are retained.
+- Change existing connections with From/To fields, or use Reverse connection to swap their ends without recreating the connected items.
+- Connection cards and dropdowns use current labels, including newly renamed items and already open forms.
+- Choose Ellipse or Rectangle under each use case’s Appearance → Use case shape. Native sizing and connector geometry carry into image and animation exports.
+- New items and Add forms now scroll into view and pulse orange, with the entry field ready to type. This also applies to other diagram types.
+- Pending edits save before Add choices are built; unfinished invalid drafts stay protected.
 
-Requires Obsidian 1.15.0 or later. Existing licenses, presets, notes, and animations continue to apply.
+Requires Obsidian 1.15.0 or later. Existing licenses, presets and animation features continue to apply.

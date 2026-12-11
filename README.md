@@ -4,6 +4,14 @@ Style, customize, animate, and export Mermaid diagrams rendered by [Pele](https:
 
 ![Diagram styled with Pele Editor|284](images/venn-diagram.png)![Diagram styled with Pele Editor|376](images/scene-analysis-timeline.png)
 
+## New in 1.8.0: Easier Use Case editing
+
+Arrange actors, use cases, and connections with up/down arrows in clearly labeled sidebar sections. Edit a connection’s **From** and **To** fields, or choose **Reverse connection** to swap its ends without recreating the connected items. Dropdowns show current names, including items you just renamed.
+
+Choose **Ellipse** or **Rectangle** for each use case under **Appearance → Use case shape**. Shape choices carry into image and animation exports.
+
+New items and Add forms now scroll into view and briefly highlight orange, with the entry field ready to type. This works across diagram types, helping you keep your place in a long sidebar.
+
 ## New in 1.7.0: Find components and order Sankey diagrams
 
 ![Findcomponents|376](images/scroll-and-highlight-side-panel.png)
